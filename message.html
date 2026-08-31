@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Messege</title>
+  <link rel="icon" type="image/png" href="Logo Portofolio.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Font Awesome -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+  >
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="message.css">
+</head>
+
+<body>
+
+  <main class="message-page">
+
+    <!-- Back -->
+    <a href="index.html" class="back-button">
+      <i class="fa-solid fa-arrow-left"></i>
+      <span>Back to Portfolio</span>
+    </a>
+
+    <!-- Message Card -->
+    <section class="message-card">
+
+      <div class="message-header">
+        <h1>
+          Send a <span>Message</span>
+        </h1>
+
+        <p>
+          Silakan isi form di bawah ini untuk mengirim pesan.
+          Saya akan dengan senang hati membaca pesan dan menghubungi
+          kamu kembali.
+        </p>
+
+      </div>
+
+
+      <!-- Form -->
+      <form id="messageForm">
+
+        <div class="form-group">
+
+          <label for="name">
+            Nama
+          </label>
+
+          <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Masukkan nama kamu"
+            required
+          >
+
+        </div>
+
+
+        <div class="form-group">
+
+          <label for="email">
+            Email
+          </label>
+
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Masukkan email kamu"
+            required
+          >
+
+        </div>
+
+
+        <div class="form-group">
+
+          <label for="message">
+            Pesan
+          </label>
+
+          <textarea
+            id="message"
+            name="message"
+            placeholder="Tulis pesan kamu di sini..."
+            required
+          ></textarea>
+
+        </div>
+
+
+        <button
+          type="submit"
+          class="send-button"
+        >
+
+          <i class="fa-solid fa-paper-plane"></i>
+
+          <span>
+            Send Message
+          </span>
+
+        </button>
+
+      </form>
+
+    </section>
+
+  </main>
+
+
+  <!-- JavaScript -->
+  <script src="message.js"></script>
+
+</body>
+</html>
